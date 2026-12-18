@@ -1,2 +1,2 @@
-last run (UTC): 2026-12-17T14:59:11.280735Z
-inserted: 47
+last run (UTC): 2026-12-18T14:51:11.771305Z
+inserted: 74
